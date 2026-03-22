@@ -1,0 +1,36 @@
+baseURL = "https://example.github.io/ai-hugo/"
+languageCode = "zh-cn"
+defaultContentLanguage = "zh-cn"
+title = "西安文旅"
+
+[params]
+  description = "西安文旅官方网站，提供景点、路线、美食与最新活动信息。"
+  city = "陕西省西安市"
+  servicePhone = "029-12345"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[menu]
+  [[menu.main]]
+    name = "首页"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "热门景点"
+    url = "/attractions/"
+    weight = 2
+  [[menu.main]]
+    name = "地道美食"
+    url = "/food/"
+    weight = 3
+  [[menu.main]]
+    name = "推荐路线"
+    url = "/routes/"
+    weight = 4
+  [[menu.main]]
+    name = "文旅资讯"
+    url = "/news/"
+    weight = 5

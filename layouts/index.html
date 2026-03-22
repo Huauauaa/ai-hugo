@@ -1,0 +1,46 @@
+{{ define "main" }}
+  <section class="hero">
+    <h1>长安常来常新</h1>
+    <p>{{ .Site.Params.description }}</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="{{ "/routes/" | relLangURL }}">查看推荐路线</a>
+      <a class="btn" href="{{ "/news/" | relLangURL }}">查看近期活动</a>
+    </div>
+  </section>
+
+  <section class="cards-section">
+    <h2>热门目的地</h2>
+    <div class="grid cards">
+      <article class="card">
+        <h3>大唐不夜城</h3>
+        <p>夜游沉浸式街区，感受盛唐文化与现代潮流融合。</p>
+      </article>
+      <article class="card">
+        <h3>秦始皇帝陵博物院</h3>
+        <p>探访兵马俑，近距离触摸中华文明的厚重历史。</p>
+      </article>
+      <article class="card">
+        <h3>西安城墙</h3>
+        <p>骑行古城墙，俯瞰古都格局与城市风貌。</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="cards-section">
+    <h2>文旅服务</h2>
+    <div class="grid cards">
+      <article class="card">
+        <h3>精品线路</h3>
+        <p>半日游、一日游、亲子游、博物馆游等主题路线一键查看。</p>
+      </article>
+      <article class="card">
+        <h3>本地美食</h3>
+        <p>肉夹馍、羊肉泡馍、凉皮、葫芦鸡等地道风味推荐。</p>
+      </article>
+      <article class="card">
+        <h3>活动日历</h3>
+        <p>节庆活动、演艺演出、文化展览实时更新。</p>
+      </article>
+    </div>
+  </section>
+{{ end }}
