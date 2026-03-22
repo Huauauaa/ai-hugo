@@ -28,7 +28,7 @@ hugo --gc --minify
 ## GitHub Pages 配置说明
 
 仓库内已包含工作流：`.github/workflows/hugo-gh-pages.yml`  
-推送到 `main`（或当前分支）后会自动构建并发布到 Pages。
+推送到 `main` 后会自动构建并发布到 Pages。
 
 如需正式上线，请在 `hugo.toml` 中将 `baseURL` 修改为你的真实地址，例如：
 

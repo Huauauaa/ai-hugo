@@ -4,7 +4,6 @@ on:
   push:
     branches:
       - main
-      - cursor/pages-c4a7
   workflow_dispatch:
 
 permissions:
