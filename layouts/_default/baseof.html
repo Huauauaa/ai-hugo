@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      {{ if .IsHome }}
+        {{ .Site.Title }}官网
+      {{ else }}
+        {{ .Title }} - {{ .Site.Title }}官网
+      {{ end }}
+    </title>
+    <meta name="description" content="{{ .Params.description | default .Site.Params.description }}" />
+    {{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+    <link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="{{ "/" | relLangURL }}">{{ .Site.Title }}官网</a>
+        <nav>
+          <ul class="nav-list">
+            {{ range .Site.Menus.main }}
+              <li><a href="{{ .URL | relLangURL }}">{{ .Name }}</a></li>
+            {{ end }}
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <main class="container">
+      {{ block "main" . }}{{ end }}
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <p>{{ .Site.Title }} | {{ .Site.Params.city }}</p>
+        <p>游客服务电话：{{ .Site.Params.servicePhone }}</p>
+      </div>
+    </footer>
+  </body>
+</html>
